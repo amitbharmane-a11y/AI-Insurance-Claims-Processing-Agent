@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+langchain
+langchain-groq
+groq
+pypdf
+pydantic
+python-dotenv
+streamlit
+requests

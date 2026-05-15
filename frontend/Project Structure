@@ -1,0 +1,15 @@
+insurance-claims-agent/
+│
+├── backend/
+│   ├── main.py
+│   ├── extractor.py
+│   ├── router.py
+│   ├── models.py
+│   ├── prompts.py
+│   ├── requirements.txt
+│   └── .env
+│
+├── frontend/
+│   └── app.py
+│
+└── README.md
